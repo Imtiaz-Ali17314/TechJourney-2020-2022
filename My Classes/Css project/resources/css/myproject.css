@@ -1,0 +1,310 @@
+.header
+{
+    height: 90px;
+    width: 1338px;
+    border: 1px solid rgb(14, 12, 12);
+    background-image: url(../images/banner.jpg);
+    background-size: contain;
+}
+.headertext
+{
+    font-style: italic;
+    font-size: x-large;
+    font-weight: bold;
+    margin-left: 480px;
+    float: left;
+    margin-top: 10px;
+    color: #1fa700;
+}
+.nav
+{
+    height: 35px;
+    width: 1338px;
+    border: 1px solid rgb(14, 11, 8);
+    background-color: rgba(236, 185, 43, 0.973);
+}
+.content
+{
+    margin-left: 250px;
+    text-align: center;
+    margin-top: -5px;
+}
+.links
+{
+    list-style: none;
+    height:20px;
+	width:50px; 
+    float: left;
+    margin-left: 50px;
+}
+.linkstext
+{
+    color: #23c000;
+    font-family: system-ui;
+    text-decoration: none;
+    text-align: center;
+    line-height:20px;
+
+}
+.ab
+{
+    border: 1px solid darkred;
+    margin-bottom: 10px;
+}
+.sidebar
+{
+    height: 480px;
+    width: 290px;
+    border: none;
+    float: left;
+
+
+}
+.headingdiv
+{
+    height: 26px;
+    width: 289px;
+    
+}
+.SBheadingtext
+{
+    color: #0a7a00;
+    font-style: italic;
+    font-variation-settings: normal;
+    font-family: sans-serif;
+    font-weight: bold;
+    float: left;
+    margin-left: 20px;
+    margin-top: 8px;
+}
+.SBdiv1
+{
+    height: 120px;
+    width: 289px;
+    border: 1px solid black;
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+}
+.Slinktext
+{
+    color: darkorange;
+    font-family: system-ui;
+    float: left;
+    text-decoration: none;
+    text-align: left;
+    line-height:15px;
+}
+
+.SBlinks
+{
+    height:15px;
+	width:258px;
+    margin-left: -10px;
+    float: top;
+
+}
+
+.insertedtext
+{
+    float: left;
+    margin-top: 10px;
+    margin-left: 17PX;
+    font-size: small;
+}
+.pic
+{
+    height: 110px;
+    width: 270px;
+    margin-left: 8px;
+    margin-top: 10px;
+    background-image: url(../images/musterbild.jpg);
+    background-size: contain;
+}
+
+.body
+{
+    height: 480px;
+    width: 1048px;
+    border: 1px solid rgb(8, 8, 7);
+    margin-left: 290px;
+    border: none;
+    border-right: 1px solid black;
+}
+.border
+{
+    height: 25px;
+    width: 1000px;
+    margin-top: 2px;
+    margin-left:20px;
+    border:none;
+}
+.border4
+{
+    height: 25px;
+    width: 1027.5px;
+    margin-top: 2px;
+    margin-left:20px;
+    background: darkgreen;
+    border: none;
+}
+.border1
+{
+    height: 50px;
+    width: 1000px;
+    margin-top: 2px;
+    margin-left:20px;
+    font-size: small;
+    border: none;
+}
+.head1
+{
+    color: #1b9200;
+    float: left;
+    margin-left: 50%;
+    font-style: italic;
+    font-size: x-large;
+    font-weight: bold;
+}
+.head2
+{
+    color: orange;
+    margin-left: 10px;
+    text-decoration: underline;
+    
+}
+.head3
+{
+    color: rgb(167, 46, 106);
+    font-style:  oblique;
+    font-family:  system-ui;
+}
+.head4
+{
+    color: white;
+    font-family:  system-ui;
+    margin-left: 5px;
+}
+.head5
+{
+    color: gray;
+   
+}
+.line
+{
+    border: none;
+    border-bottom:1px solid black;
+    height: 1px;
+    width: 1027.5px;
+    margin-top: 2px;
+    margin-left:20px;
+}
+.tam
+{
+    height: 25px;
+    width: 1027.5px;
+    margin-top: 2px;
+    margin-left:20px;
+    background: darkgreen;
+    border: none;
+}
+.ta
+{
+    color: white;
+    font-family:  system-ui;
+    margin-left: 5px;
+}
+
+
+.footer
+{
+    height: 25px;
+    width: 1337px;
+    border: 1px solid rgb(15, 13, 12); 
+    background: rgba(236, 185, 43, 0.973);;
+}
+.txt
+{
+    color: rgb(70, 158, 70);
+    margin-left: 50%;
+    font-size: small; 
+    line-height: 20px;
+}
+ul li:hover
+{
+ background-color: rgb(231, 228, 228);
+}
+
+
+
+
+.link1
+{
+    font-size: xxx-large;
+    font-style: italic;
+    font-family: fantasy;
+    color: rgb(133, 0, 122);
+    float: left;
+    margin-top: 200;
+    margin-left: 400;
+}
+.link2
+{
+    font-size: xxx-large;
+    font-style: italic;
+    font-family: fantasy;
+    color: mediumblue;
+    float: left;
+    margin-top: 200;
+    margin-left: 400;
+}
+.link3
+{
+    font-size: xxx-large;
+    font-style: italic;
+    font-family: fantasy;
+    color: darkgreen;
+    float: left;
+    margin-top: 200;
+    margin-left: 400;
+}
+.link4
+{
+    font-size: xxx-large;
+    font-style: italic;
+    font-family: fantasy;
+    color:darkmagenta;
+    float: left;
+    margin-top: 200;
+    margin-left: 400;
+}
+.link5
+{
+    font-size: xxx-large;
+    font-style: italic;
+    font-family: fantasy;
+    color: darkred;
+    float: left;
+    margin-top: 200;
+    margin-left: 400;
+}
+.link6
+{
+    font-size: xxx-large;
+    font-style: italic;
+    font-family: fantasy;
+    color:darkorange;
+    float: left;
+    margin-top: 200;
+    margin-left: 400;
+}
+.link7
+{
+    font-size: xxx-large;
+    font-style: italic;
+    font-family: fantasy;
+    color: darkcyan;
+    float: left;
+    margin-top: 200;
+    margin-left: 400;
+}

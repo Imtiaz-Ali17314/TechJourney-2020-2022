@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title> one</title>
+    </head>
+    <body>
+        <form>
+            <input type="text" id="name" name="name" placeholder="Enter Name"><br><br>
+            <input type="number" id="roll" name="roll" placeholder="Enter Roll"><br><br>
+            <input type="text" id="class" name="class" placeholder="Enter class"><br><br>
+            <input type="button" id="add" name="add" value="add">
+        </form>
+        <p id="error" style="display: none; color: red;">Please Enter Name</p>
+        <p id="error1" style="display: none; color: red;">Wrong input in name field</p>
+        <p id="error2" style="display: none; color: red;">Please Enter Roll</p>
+        <table border="1" cellspacing = "0">
+            <thead>
+                <td>Name</td>
+                <td>Roll</td>
+                <td>class</td>
+            </thead>
+            <tbody id="addData">
+
+
+            </tbody>
+            
+        </table><br><br>
+        <table border="1" cellspacing = "0">
+            <thead>
+                <td>Name</td>
+                <td>Roll</td>
+                <td>Class</td>
+                <td><input type="text" id="search" placeholder="Search by name or roll"></td>
+            </thead>
+            <tbody id="searchData">
+
+
+
+            </tbody>
+        </table><br><br>
+        
+        <p id="error3" style="display: none; color: red;">Please Enter Name</p>
+        <input type="text" id="eidtName" placeholder="Edit Name">
+        <input type="button" id="ok" name="ok" value="ok">
+        <input type="hidden" id="hidData">        
+    </body>
+    <script src="one.js"></script>
+</html>

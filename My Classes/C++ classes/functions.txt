@@ -1,0 +1,85 @@
+#include<iostream>
+#include<conio.h>
+#include<string>
+
+
+using namespace std;
+
+struct Teachers{
+
+	int id;
+	string name;
+
+
+
+};
+void showTeachers(Teachers teacher[])
+{
+	cout << "Id     " << " Name  " << endl;
+	for (int i = 0; i <= 4; i++)
+	{
+		if (teacher[i].id != 0)
+		{
+			cout << teacher[i].id << "    " << teacher[i].name << endl;
+		}
+		
+	}
+}
+
+void addTeacher(Teachers teacher[])
+{
+	Teachers newTeacher;
+	getline(cin, newTeacher.name);
+	cin >> newTeacher.id;
+	teacher[2] = newTeacher;
+
+
+}
+void deleteTeacher(int id, Teachers teacher[])
+{
+	for (int i = 0; i <= 4; i++)
+	{
+		if (teacher[i].id == id)
+		{
+
+			teacher[i].id = 0;
+			teacher[i].name = " ";
+		}
+	}
+
+}
+
+
+int main(
+)
+{
+	Teachers teacher[5];
+
+	teacher[0].name = "Ali";
+	teacher[0].id = 1;
+
+	teacher[1].name = "Aslam";
+	teacher[1].id = 2;
+	teacher[2].name = " ";
+	teacher[2].id = 0;
+	teacher[3].name = " ";
+	teacher[3].id = 0;
+	teacher[4].name = " ";
+	teacher[4].id = 0;
+
+
+
+
+	showTeachers(teacher);
+
+	addTeacher(teacher);
+	showTeachers(teacher);
+	deleteTeacher(9,teacher);
+	showTeachers(teacher);
+
+
+
+
+	_getch();
+	return 0;
+}

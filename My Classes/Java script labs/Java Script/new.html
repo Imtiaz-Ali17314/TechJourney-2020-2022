@@ -1,0 +1,53 @@
+<html>
+    <head>
+        <title>
+            Revise
+        </title>
+    </head>
+    <body>
+        <form>
+            <input type="text" name="name" id="name" placeholder="Enter Name"><br><br>
+            <input type="text" name="roll" id="roll" placeholder="Enter Roll"><br><br>
+            <input type="text" name="class" id="class" placeholder="Enter Class"><br><br>
+            <input type="button" name="sub" id="add" value="add">  
+        </form>
+        <p id="error" style="display: none; color:red;"> Please Enter Name</p>
+        <p id="error1" style="display: none; color: red;">Wrong input in name field</p>
+        <p id="error2" style="display: none; color: red;"> Please Enter Roll</p>
+        <p id="error3" style="display: none; color: red;">Already exist</p>
+
+        <table border= "1" cellspacing = "0">
+            <thead >
+                <td>Name</td>
+                <td>Roll</td>
+                <td>Class</td>
+            </thead>
+            <tbody id="addData">
+
+
+
+            </tbody>
+        </table><br><br>
+        <table border="1" cellspacing = "0">
+            <thead>
+                <td>Name</td>
+                <td>Roll</td>
+                <td>Class</td>
+                <td><input type="text" id="search" placeholder="Search by name or roll"></td>
+            </thead>
+            <tbody id="searchData">
+
+
+
+            </tbody>
+        </table><br><br>
+
+        <input type="hidden" id="hidden" name="hidden">
+        <input type="text" id="editName" placeholder="Edit Name">
+        <input type="button" id="ok" value="ok">
+
+
+
+    </body>
+    <script src="new.js"></script>
+</html>

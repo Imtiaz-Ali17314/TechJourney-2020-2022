@@ -1,0 +1,57 @@
+<html>
+    <head>
+        <title>New project</title>
+       
+    </head>
+    <body>
+        <from>
+            <input type="text"  id="name" placeholder="Entr Name"><br><br>
+            <input type="text" id="roll" placeholder="Entr Roll No"><br><br>
+            <input type="text" id="class" placeholder="Entr class"><br><br>
+            <input type="button" name="sub" id="sub" value="add"><br><br>
+
+        
+        </from>
+        <p id="error" style="display:none;color:red">Please Enter Name</p>
+        <p id="error1" style="display:none;color:red">Wrong input in name field</p>
+        <p id="error2" style="display:none;color:red">Please Enter Roll No</p>
+        
+        <table border = "1" cellspacing = "0">
+            <thead  >
+                <td>Name</td>
+                <td>Roll No</td>
+                <td>Class</td>
+            </thead>
+            <tbody id="addData">
+
+
+
+            </tbody>
+        </table><br><br>
+  
+        <table border = "1" cellspacing = "0">
+                <thead  >
+                    <td>Name</td>
+                    <td>Roll No</td>
+                    <td>Class</td>
+
+                   <td><input type="text" id="search"></td> 
+                </thead>
+                <tbody id="searchData">
+    
+                   
+    
+                </tbody>
+                
+            </table><br><br>
+            <input type="hidden" id="hidName" name="hidName" >
+            <input type="text" id="updateName" placeholder="update Name">
+            <input type="button" id="update" value="update">
+    
+            
+    </body>
+   
+    <script src="java.js"></script>
+
+
+</html>

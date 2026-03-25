@@ -1,0 +1,44 @@
+
+
+
+
+
+
+
+.one{
+    height: 100px;
+    width: 50%;
+    border: 2px solid red;
+    background-color: aqua;
+}
+.two{
+    height: 100px;
+    width: 80%;
+    border: 2px solid green;
+    background-color: pink;
+}
+
+
+@media screen and (min-width: 480px) {
+
+
+    body {
+      background-color: lightgreen;
+    }
+  
+
+}
+
+  @media screen and (max-width: 480px) {
+    body {
+      background-color: green;
+    }
+  }
+
+@media screen and (max-width: 1199px) and (min-width: 1080px) {
+
+    .one{
+       
+        background-color: red;
+    }
+}

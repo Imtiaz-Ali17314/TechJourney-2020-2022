@@ -1,0 +1,565 @@
+
+#include <iostream>
+#include<conio.h>
+#include<string>
+using namespace std;
+int controller(string , int );
+
+int supplierManagement()
+{
+	system("cls");
+	cout << "               SUPPLIER" << endl;
+	cout << endl << "  1. Name" << endl;
+	cout << "  2. ID no." << endl;
+	cout << "  3. PH no." << endl;
+	cout << "  4. Adress" << endl;
+	cout << endl << endl;
+	cout << "  Press (9) = Go back" << endl;
+	cout << "  Press (0) = exit" << endl;
+}
+int nsabiaccount()
+{
+	system("cls");
+	cout << "               NASABI ACCOUNT" << endl;
+	cout << endl << "  1. Account no." << endl;
+	cout << "  2. Total balance" << endl;
+	cout << "  3. Remain balance" << endl;
+	cout << endl << endl;
+	cout << "  Press (9) = Go back" << endl;
+	cout << "  Press (0) = exit" << endl;
+
+}
+int Gnsabiaccount()
+{
+	system("cls");
+	cout << "               GAIRNASABI ACCOUNT" << endl;
+	cout << endl << "  1. Account no." << endl;
+	cout << "  2. Total balance" << endl;
+	cout << "  3. Remain balance" << endl;
+	cout << endl << endl;
+	cout << "  Press (9) = Go back" << endl;
+	cout << "  Press (0) = exit" << endl;
+
+}
+
+int mtabaccount()
+{
+	system("cls");
+	cout << "               MATAB ACCOUNT" << endl;
+	cout << endl << "  1. Account no." << endl;
+	cout << "  2. Total balance" << endl;
+	cout << "  3. Remain balance" << endl;
+	cout << endl << endl;
+	cout << "  Press (9) = Go back" << endl;
+	cout << "  Press (0) = exit" << endl;
+
+}
+
+int cantienaccount()
+{
+	system("cls");
+	cout << "               CANTIEN ACCOUNT" << endl;
+	cout << endl << "  1. Account no." << endl;
+	cout << "  2. Total balance" << endl;
+	cout << "  3. Remain balance" << endl;
+	cout << endl << endl;
+	cout << "  Press (9) = Go back" << endl;
+	cout << "  Press (0) = exit" << endl;
+
+}
+
+
+int bakeriaccount()
+{
+	system("cls");
+	cout << "               BAKERI ACCOUNT" << endl;
+	cout << endl << "  1. Account no." << endl;
+	cout << "  2. Total balance" << endl;
+	cout << "  3. Remain balance" << endl;
+	cout << endl << endl;
+	cout << "  Press (9) = Go back" << endl;
+	cout << "  Press (0) = exit" << endl;
+
+}
+
+
+int dhiFaccount()
+{
+	system("cls");
+	cout << "               DHIFROSHI ACCOUNT" << endl;
+	cout << endl << "  1. Account no." << endl;
+	cout << "  2. Total balance" << endl;
+	cout << "  3. Remain balance" << endl;
+	cout << endl << endl;
+	cout << "  Press (9) = Go back" << endl;
+	cout << "  Press (0) = exit" << endl;
+
+}
+
+
+int KfshFaccount()
+{
+	system("cls");
+	cout << "               KFSHFROSHI ACCOUNT" << endl;
+	cout << endl << "  1. Account no." << endl;
+	cout << "  2. Total balance" << endl;
+	cout << "  3. Remain balance" << endl;
+	cout << endl << endl;
+	cout << "  Press (9) = Go back" << endl;
+	cout << "  Press (0) = exit" << endl;
+
+}
+
+
+int WrdiFaccount()
+{
+	system("cls");
+	cout << "               WARDIFROSHI ACCOUNT" << endl;
+	cout << endl << "  1. Account no." << endl;
+	cout << "  2. Total balance" << endl;
+	cout << "  3. Remain balance" << endl;
+	cout << endl << endl;
+	cout << "  Press (9) = Go back" << endl;
+	cout << "  Press (0) = exit" << endl;
+
+}
+int amumiaccount()
+{
+	system("cls");
+	cout << "               AMUMI ACCOUNT" << endl;
+	cout << endl << "  1. Account no." << endl;
+	cout << "  2. Total balance" << endl;
+	cout << "  3. Remain balance" << endl;
+	cout << endl << endl;
+	cout << "  Press (9) = Go back" << endl;
+	cout << "  Press (0) = exit" << endl;
+
+}
+
+
+int faccount()
+{
+	int choice;
+									system("cls");
+			cout<<"               FROSHGAH ACCOUNT"<<endl;
+			cout<<endl<<"  Press (1) = Kitabfroshi(nsabi) Account"<<endl;
+			cout<<endl<<"  Press (2) = Kitabfroshi(Gair nsabi) Account"<<endl;
+			cout<<endl<<"  Press (3) = Kitabfroshi(matab) Account"<<endl;
+			cout<<"  Press (4) = Cantien Account"<<endl;
+			cout<<"  Press (5) = Bakeri Account"<<endl;
+			cout<<"  Press (6) = Dhifroshi Account"<<endl;
+			cout<<"  Press (7) = kfshfroshi Account"<<endl;
+			cout<<"  Press (8) = Wardifroshi Account"<<endl;
+			cout<<"  Press (9) = AMUMI Account" << endl;
+			cout<<endl<<endl;
+			cout<<"  Press (9) = Go back"<<endl;
+			cout<<"  Press (0) = exit"<<endl;
+			cin>>choice;
+			controller("FroshgahAccount", choice);
+}
+int staaccount()
+{
+								system("cls");
+			cout<<"               STAFF ACCOUNT"<<endl;
+			cout<<endl<<"  1. Account no."<<endl;
+			cout<<"  2. Total balance"<<endl;
+			cout<<"  3. Remain balance"<<endl;
+			cout<<endl<<endl;
+			cout<<"  Press (9) = Go back"<<endl;
+			cout<<"  Press (0) = exit"<<endl;
+			
+}
+int stuaccount()
+{
+					system("cls");
+			cout<<"               STUDENT ACCOUNT"<<endl;
+			cout<<endl<<"  1. Account no."<<endl;
+			cout<<"  2. Total balance"<<endl;
+			cout<<"  3. Remain balance"<<endl;
+			cout<<endl<<endl;
+			cout<<"  Press (9) = Go back"<<endl;
+			cout<<"  Press (0) = exit"<<endl;
+			
+}
+int AccountManagement()
+{
+	int choice;
+	system("cls");
+cout<<"               ACCOUNTS"<<endl;
+cout<<endl<<"  Press (1) = Student Account"<<endl;
+cout<<"  Press (2) = Staff Account"<<endl;
+cout<<"  Press (3) = Froshgah Accounts"<<endl;
+cout<<endl<<endl;
+cout<<"  Press (9) = Go back"<<endl;
+cout<<"  Press (0) = exit"<<endl;
+cin>>choice;
+controller("",choice);
+}
+int BillManagement()
+{
+	system("cls");
+cout<<"               BILL"<<endl;
+cout<<endl<<"  1. Bill no."<<endl;
+cout<<"  2. no. of Items"<<endl;
+cout<<"  3. Total Amount"<<endl;
+cout<<endl<<endl;
+cout<<"  Press (9) = Go back"<<endl;
+cout<<"  Press (0) = exit"<<endl;
+
+}
+int staffManagement()
+{
+	system("cls");
+cout<<"               STAFF"<<endl;
+cout<<endl<<"  1. NAME"<<endl;
+cout<<"  2. ID no."<<endl;
+cout<<"  3. PH no."<<endl;
+cout<<"  4. ADRESS"<<endl;
+cout<<endl<<endl;
+cout<<"  Press (9) = Go back"<<endl;
+cout<<"  Press (0) = exit"<<endl;
+
+}
+int studentManagement()
+{
+		system("cls");
+cout<<"               STUDENTS"<<endl;
+cout<<endl<<"  1. NAME"<<endl;
+cout<<"  2. CODE"<<endl;
+cout<<"  3. CLASS"<<endl;
+cout<<"  4. ADRESS"<<endl;
+cout<<endl<<endl;
+cout<<"  Press (9) = Go back"<<endl;
+cout<<"  Press (0) = exit"<<endl;
+
+}
+int phalfiroshi()
+{
+	system("cls");
+	cout<<"               PHAL FROSHI"<<endl;
+	cout<<endl<<"  1. Name Of Item"<<endl;
+	cout<<"  2. RS"<<endl;
+	cout<<endl<<endl;
+	cout<<"  Press (9) = Go back"<<endl;
+	cout<<"  Press (0) = exit"<<endl;
+	
+}
+int dhifiroshi()
+{
+	system("cls");
+	cout<<"               DAHI FROSHI"<<endl;
+	cout<<endl<<"  1. Weight"<<endl;
+	cout<<"  2. RS"<<endl;
+	cout<<endl<<endl;
+	cout<<"  Press (9) = Go back"<<endl;
+	cout<<"  Press (0) = exit"<<endl;
+	
+}
+int bakeri()
+{
+system("cls");
+	cout<<"               BAKERI"<<endl;
+	cout<<endl<<"  1. Name Of Item"<<endl;
+	cout<<"  2. RS"<<endl;
+	cout<<endl<<endl;
+	cout<<"  Press (9) = Go back"<<endl;
+	cout<<"  Press (0) = exit"<<endl;
+	
+}
+
+int uniform()
+{
+	system("cls");
+			cout<<endl<<"         UNIFORM"<<endl;
+			cout<<"  1. uniform type "<<endl;
+			cout<<"  2. RS "<<endl;
+			cout<<endl<<endl;
+			cout<<"  press (9)= Go back "<<endl;
+			cout<<"  Press (0)= exit"<<endl;
+			
+}
+
+int cot()
+{
+	system("cls");
+			cout<<endl<<"         COT"<<endl;
+			cout<<"  1. cot type "<<endl;
+			cout<<"  2. RS "<<endl;
+			cout<<endl<<endl;
+			cout<<"  press (9)= Go back "<<endl;
+			cout<<"  Press (0)= exit"<<endl;
+			
+}
+
+int shoes()
+{
+	system("cls");
+			cout<<endl<<"         SHOES"<<endl;
+			cout<<"  1. Shoes type "<<endl;
+			cout<<"  2. RS "<<endl;
+			cout<<endl<<endl;
+			cout<<"  press (9)= Go back "<<endl;
+			cout<<"  Press (0)= exit"<<endl;
+			
+}
+
+int kfshfroshi()
+{
+
+	int choice;
+system("cls");
+	cout<<"               KFSH FROSHI"<<endl;
+	cout<<endl<<"  Press (1) = Shoes"<<endl;
+	cout<<"  Press (2) = Cot"<<endl;
+	cout<<"  Press (3) = Uniform"<<endl;
+	cout<<endl<<endl;
+	cout<<"  Press (9) = Go back"<<endl;
+	cout<<"  Press (0) = exit"<<endl;
+	cin>>choice;
+	controller("kfshFrosji",choice);
+	
+}
+int cantien()
+{
+	system("cls");
+	cout<<"               CANTIEN"<<endl;
+	cout<<endl<<"  1. Name of Item"<<endl;
+	cout<<"  2. Type of Item"<<endl;
+	cout<<"  3. RS"<<endl;
+	cout<<endl<<endl;
+	cout<<"  Press (9) = Go back"<<endl;
+	cout<<"  Press (0) = exit"<<endl;
+}
+
+
+int Gairnisabi()
+{
+			system("cls");
+				cout<<endl<<"         GAIR NISABI"<<endl;
+			cout<<"  1. Book Name "<<endl;
+			cout<<"  2. RS "<<endl;
+			cout<<endl<<endl;
+			cout<<"  press (9)= Go back "<<endl;
+			cout<<"  Press (0)= exit"<<endl;
+			
+}
+
+int nisabi()
+{
+
+	system("cls");
+			cout<<endl<<"         NISABI"<<endl;
+			cout<<"  1. Book Name "<<endl;
+			cout<<"  2. RS "<<endl;
+			cout<<endl<<endl;
+			cout<<"  press (9)= Go back "<<endl;
+			cout<<"  Press (0)= exit"<<endl;
+			
+		
+}
+
+int kitabFiroshi()
+{
+
+	int choice;
+	system("cls");
+	cout<<"               KITAB FROSHI"<<endl;
+	cout<<endl<<"  Press (1) = Nisaabi"<<endl;
+	cout<<"  Press (2) = Gair Nisaabi"<<endl;
+	cout<<endl<<endl;
+	cout<<"  Press (9) = Go back"<<endl;
+	cout<<"  Press (0) = exit"<<endl;
+	cin>>choice;
+	controller("kitabFiroshi",choice);
+
+
+}
+
+int firoshgah()
+{
+	int choice;
+	system("cls");
+cout<<"               FROSHGAHS"<<endl;
+cout<<endl<<"  Press (1) = Kitab Froshi"<<endl;
+cout<<"  Press (2) = Cantien"<<endl;
+cout<<"  Press (3) = KfSh Froshi"<<endl;
+cout<<"  Press (4) = Bakeri"<<endl;
+cout<<"  Press (5) = Dahi Froshi"<<endl;
+cout<<"  Press (6) = Phal Froshi"<<endl;
+cout<<endl<<endl;
+cout<<"  Press (9) = back "<<endl;
+cout<<"  Press (0) = exit "<<endl;
+cin>>choice;
+controller("Froshaghs",choice);
+
+}
+int controller(string fun, int choice)
+{
+	if (fun == "dashboard")
+	{
+		if (choice == 1)
+		{
+			firoshgah();
+		}
+		if (choice == 2)
+		{
+			studentManagement();
+		}
+		if (choice == 3)
+		{
+			staffManagement();
+		}
+		if (choice == 4)
+		{
+			BillManagement();
+		}
+		if (choice == 5)
+		{
+			AccountManagement();
+		}
+		if (choice == 6)
+		{
+			supplierManagement();
+		}
+
+	}
+	if (fun == "Froshgahs")
+	{
+		if (choice == 1)
+		{
+			kitabFiroshi();
+		}
+		if (choice == 2)
+		{
+			cantien();
+		}
+		if (choice == 3)
+		{
+			kfshfroshi();
+		}
+		if (choice == 4)
+		{
+			bakeri();
+		}
+		if (choice == 5)
+		{
+			dhifiroshi();
+		}
+		if (choice == 6)
+		{
+			phalfiroshi();
+		}
+	}
+	if (fun == "KitabFroshi")
+	{
+		if (choice == 1)
+		{
+			nisabi();
+		}
+		if (choice == 2)
+		{
+			Gairnisabi();
+		}
+	}
+	if (fun == "KfshFroshi")
+	{
+		if (choice == 1)
+		{
+			shoes();
+		}
+		if (choice == 2)
+		{
+			cot();
+		}
+		if (choice == 3)
+		{
+				uniform();
+		}
+	}
+	if (fun == "Accounts")
+	{
+		if (choice == 1)
+		{
+			stuaccount();
+		}
+		if (choice == 2)
+		{
+			staaccount();
+		}
+		if (choice == 3)
+		{
+			faccount();
+		}
+	}
+	if (fun == "FroshgahAccounts")
+	{
+		if (choice == 1)
+		{
+			nsabiaccount();
+		}
+		if (choice == 2)
+		{
+			Gnsabiaccount();
+		}
+		if (choice == 3)
+		{
+			mtabaccount();
+		}
+		if (choice == 4)
+		{
+			cantienaccount();
+		}
+		if (choice == 5)
+		{
+			bakeriaccount();
+		}
+		if (choice == 6)
+		{
+			dhiFaccount();
+		}
+		if (choice == 7)
+		{
+			KfshFaccount();
+		}
+		if (choice == 8)
+		{
+			WrdiFaccount();
+		}
+		if (choice == 9)
+		{
+			amumiaccount();
+		}
+	}
+	if (fun == "SupplierManagement")
+	{
+			firoshgah();
+	}
+	}
+		
+
+int dashboard()
+{
+	int choice;
+	system("cls");
+	cout << "                     SHOBA FROSHGAH" << endl;
+	cout << endl << "  Press (1) = Froshgahs" << endl;
+	cout << "  Press (2) = Students" << endl;
+	cout << "  Press (3) = Staff" << endl;
+	cout << "  Press (4) = Bill" << endl;
+	cout << "  Press (5) = Account" << endl;
+	cout << "  Press (6) = Supplier" << endl;
+	cin >> choice;
+	controller("dashboard", choice);
+}
+
+int main()
+{
+		dashboard();
+
+
+
+
+
+	getch();
+}
+
