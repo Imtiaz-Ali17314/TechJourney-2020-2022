@@ -108,28 +108,6 @@ CREATE TABLE `benazmi` (
 
 Located in `My Classes/C++ classes/`, [My Project.txt](file:///d:/for%20CV/My%20learnings/TechJourney-2020-2022/My%20Classes/C++%20classes/My%20Project.txt) contains a terminal-based Enterprise Resource Planning (ERP) application developed in C++ to manage multiple commercial units (Shops) operating on the Jamia campus.
 
-```mermaid
-graph TD
-    Main[main] --> Dash[dashboard - Shoba Froshgah]
-    Dash -->|1| Frosh[Shops - Froshgahs]
-    Dash -->|2| StuM[Student Records]
-    Dash -->|3| Staff[Staff Records]
-    Dash -->|4| Bills[Bill Tracking]
-    Dash -->|5| Acc[Account Ledgers]
-    Dash -->|6| Supp[Suppliers Ledger]
-
-    Frosh --> Kitab[Bookstore - Kitab Froshi]
-    Frosh --> Cant[Canteen - Cantien]
-    Frosh --> Shoe[Shoe & Uniform - Kfsh Froshi]
-    Frosh --> Bakery[Bakery]
-    Frosh --> Dairy[Yogurt Shop - Dahi Froshi]
-    Frosh --> Fruit[Fruit Shop - Phal Froshi]
-
-    Acc --> SAcc[Student Accounts]
-    Acc --> StAcc[Staff Accounts]
-    Acc --> FAcc[Shop Ledgers]
-```
-
 ### ⚙️ Feature Specifications
 *   **Integrated Ledgers**: Kitab Froshi (divided into Nisabi, Gair-nisabi, and Matab categories), Canteen, Shoe/Uniform Store (Kfsh Froshi), Bakery, Yogurt Shop, and Fruit Shop.
 *   **Account Bookkeeping**: Monitors account numbers, total balance, and remaining balance across Students, Staff, Suppliers, and General Bookstore ledgers.
