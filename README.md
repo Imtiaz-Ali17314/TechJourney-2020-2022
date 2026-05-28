@@ -45,26 +45,6 @@ The system employs a dual-database architecture:
 
 This division ensures that the local discipline system is lightweight, secure, and synchronized with the institution's main registry without duplicating student master details.
 
-```mermaid
-graph TD
-    subgraph Client [Client Browser]
-        UI[RTL Urdu Interface] <--> JS[vanilla JS Array Filter]
-    end
-
-    subgraph PHP_Backend [PHP Application Server]
-        Auth[session.php / authenticate.php] --> Forms[PHP Forms / Views]
-        Forms --> LocalDBConn[include.php]
-        Forms --> CentralDBConn[includesql.php]
-    end
-
-    subgraph Databases [Data Storage Layers]
-        LocalDBConn <-->|MySQLi Port 3306| MySQL[(MySQL DB: shobanazam)]
-        CentralDBConn <-->|sqlsrv Port 1433| MSSQL[(MS SQL Server DB: Jamia_SMS)]
-    end
-
-    MySQL --- |Disciplinary Logs & Infractions| StudentRecord[Student Disciplinary Profile]
-    MSSQL --- |Master Registry data| StudentRecord
-```
 
 ### 📋 Detailed File Map (Shoba Nazam)
 *   **Database Config**:
